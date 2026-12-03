@@ -16,9 +16,9 @@ A curated list of awesome things and projects built by Algerian developers.
 
 ## Applications
 
-* [Alfanous](https://github.com/Alfanous-team/alfanous) ⭐ 286 | 🐛 25 | 🌐 Python | 📅 2026-06-14 - Alfanous is an Arabic search engine API provides a simple and advanced search in Quran
+* [Alfanous](https://github.com/Alfanous-team/alfanous) ⭐ 287 | 🐛 25 | 🌐 Python | 📅 2026-06-14 - Alfanous is an Arabic search engine API provides a simple and advanced search in Quran
 * [LSQLApp](https://github.com/houarizegai/lsqlapp) ⭐ 109 | 🐛 0 | 🌐 Java | 📅 2023-09-18 - A desktop application that helps teachers in practical work (TP) to evaluate students. It also helps students to learn SQL.
-* [Vue Resume](https://github.com/SakhriHoussem/vue-resume) ⭐ 81 | 🐛 2 | 🌐 Vue | 📅 2020-05-27 - A live resume builder using VueJs
+* [Vue Resume](https://github.com/SakhriHoussem/vue-resume) ⭐ 80 | 🐛 2 | 🌐 Vue | 📅 2020-05-27 - A live resume builder using VueJs
 * [OpenClass](https://github.com/youben11/open-class/) ⭐ 8 | 🐛 3 | 🌐 CSS | 📅 2018-11-23 - OpenClass is a web app that promotes information sharing through organized workshops.
 * [Cryptili](https://github.com/youben11/cryptili) ⭐ 2 | 🐛 1 | 🌐 Java | 📅 2017-03-20 - Cryptili is a lightweight Android app that allows you to encrypt/decrypt messages and send them through a different app.
 * [Timgad](https://github.com/OpenDZ/timgad) ⭐ 2 | 🐛 0 | 🌐 C | 📅 2017-02-16 - Timgad is a kernel Linux Security Module that collects per process and system-wide security protections that are not handled by the core kernel itself.
@@ -106,4 +106,4 @@ These rules could be made stricter over time.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
